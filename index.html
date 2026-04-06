@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Nusa Penida</title>
+
+<style>
+:root {
+    --primary: #0077b6;   
+    --secondary: #00b4d8; 
+    --accent: #f4a261;    
+    --light: #f1faee;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--light);
+    color: #333;
+}
+
+header {
+    background: url('https://digitaltravelcouple.com/wp-content/uploads/2022/05/nusa-penida-beaches-1.jpg') center/cover;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    color: white;
+}
+
+header h1 {
+    font-size: 40px;
+}
+
+nav {
+    background: var(--primary);
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.container {
+    padding: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.content {
+    padding: 15px;
+}
+
+.content h2 {
+    margin: 0;
+    color: var(--primary);
+}
+
+.form-container {
+    margin-top: 50px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    border: 1px solid #ddd;
+}
+
+.form-container h2 {
+    color: var(--primary);
+}
+
+.form-section {
+    margin-bottom: 20px;
+}
+
+.form-section h3 {
+    color: var(--secondary);
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 12px;
+    width: 100%;
+    background: var(--secondary);
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--primary);
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: var(--primary);
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<header id="home">
+    <h1>Nusa Penida</h1>
+    <p>Surga Tersembunyi di Bali 🌴</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">Tentang</a>
+    <a href="#gallery">Galeri</a>
+    <a href="#booking">Booking</a>
+</nav>
+
+<div class="container">
+
+<section id="about">
+    <h2>Tentang Nusa Penida</h2>
+    <p>Nusa Penida adalah pulau eksotis di tenggara Bali, Indonesia, yang terkenal dengan tebing curam, pantai berpasir putih, dan situs selam kelas dunia. 
+       Bagian dari Kabupaten Klungkung, pulau ini menawarkan suasana alam yang masih asri dan mistis, berbeda dengan Bali daratan. Destinasi utamanya meliputi 
+       Pantai Kelingking, Broken Beach, dan Angel’s Billabong.</p>
+</section>
+
+<section id="gallery">
+    <h2>Galeri Wisata</h2>
+
+    <div class="gallery">
+
+        <div class="card">
+            <img src="https://finnsbeachclub.com/wp-content/uploads/2023/12/beautiful-tropical-white-sand-beach-at-diamond-bea-2023-11-27-05-18-14-utc.jpg">
+            <div class="content">
+                <h2>Diamond Beach</h2>
+                <p>Pantai indah dengan pasir putih dan tebing tinggi.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://www.gotravelaindonesia.com/wp-content/uploads/angels-billabong-nusa-penida.jpg">
+            <div class="content">
+                <h2>Angel's Billabong</h2>
+                <p>Kolam alami dengan air jernih.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://cdn.prod.website-files.com/66fab24d6dde4d79b3b50865/679b498a2ba4e00fb4ecac62_Kelingking%20Beach%20Itinerary-p-1080.webp">
+            <div class="content">
+                <h2>Kelingking Beach</h2>
+                <p>Tebing unik berbentuk dinosaurus.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://digitaltravelcouple.com/wp-content/uploads/2022/05/broken-beach-nusa-penida-2018-drone-topdown.jpg">
+            <div class="content">
+                <h2>Broken Beach</h2>
+                <p>Tebing melingkar unik.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <h2>Video & Audio</h2>
+    <video width="100%" controls>
+        <source src="aset/nusa penida.mp4" type="video/mp4">
+    </video>
+
+    <audio controls>
+        <source src="aset/nusa penida.mp4" type="audio/mpeg">
+    </audio>
+</section>
+
+<section id="booking" class="form-container">
+<h2>Formulir Pemesanan Wisata</h2>
+
+<form onsubmit="kirim(event)">
+
+<div class="form-section">
+<h3>Informasi Pemesan</h3>
+<input type="text" placeholder="Nama" required>
+<input type="tel" placeholder="No HP" required>
+<input type="email" placeholder="Email" required>
+</div>
+
+<div class="form-section">
+<h3>Detail Pemesanan</h3>
+<select required>
+<option value="">Pilih Paket</option>
+<option>One Day Trip</option>
+<option>Snorkeling</option>
+<option>2 Hari 1 Malam</option>
+</select>
+
+<input type="date" required>
+<input type="number" placeholder="Jumlah Orang" required>
+</div>
+
+<div class="form-section">
+<h3>Tambahan</h3>
+<label><input type="checkbox"> Makan</label><br>
+<label><input type="checkbox"> Tour Guide</label><br>
+<label><input type="checkbox"> Dokumentasi</label>
+</div>
+
+<button type="submit">Kirim Pemesanan</button>
+
+</form>
+</section>
+
+</div>
+
+<footer>
+© 2026 Nusa Penida Travel
+</footer>
+
+<script>
+function kirim(e){
+    e.preventDefault();
+    alert("Pemesanan berhasil dikirim!");
+}
+</script>
+
+</body>
+</html>
